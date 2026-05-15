@@ -1,7 +1,7 @@
 {
   "info": {
-    "name": "To-do List API - Part 1",
-    "_postman_id": "todo-list-api-part1",
+    "name": "To-do List API - Part 2",
+    "_postman_id": "todo-list-api-part2",
     "description": "Postman collection cho project To-do List API: register, login, CRUD task, mark done.",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
